@@ -27,7 +27,7 @@
 
 .card-price {
     font-size: 20px;
-    color: rgba(38, 37, 30, 0.5);
+    color: rgba(38, 37, 30, 0);
     display: inline-flex;
     align-items: baseline;
 }
@@ -35,12 +35,12 @@
 .card-price-amount {
     font-size: 22px;
     font-weight: 400;
-    color: rgba(38, 37, 30, 0.5);
+    color: rgb(12, 12, 12);
 }
 
 .card-price-period {
     font-size: 14px;
-    color: rgba(38, 37, 30, 0.5);
+    color: rgba(40, 0, 187, 0.5);
 }
 
 .card-content {

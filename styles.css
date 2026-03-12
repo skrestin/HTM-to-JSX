@@ -57,12 +57,12 @@ body {
 .card-price-amount {
     font-size: 22px;
     font-weight: 400;
-    color: rgba(38, 37, 30, 0.5);
+    color: rgb(82, 82, 82);
 }
 
 .card-price-period {
     font-size: 14px;
-    color: rgba(38, 37, 30, 0.5);
+    color: rgb(91, 143, 0);
 }
 
 .card-content {
@@ -137,10 +137,39 @@ body {
     transform: translateX(-50%);
     font-size: 14px;
     color: #666;
-    background: #fff;
+    background: #b0b0b0;
     padding: 8px 16px;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+
+.download-button.outline {
+    background-color: transparent;
+    border: 1px solid #e6e5e0;
+    color: #333;
+}
+
+.download-button.outline:hover {
+    background-color: #D8D6CE;
+}
+
+.download-button.outline:active {
+    background-color: #D8D6CE;
+}
+
+.download-button.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.download-button.disabled:hover {
+    background-color: transparent;
+    
+}
+
+.download-button.disabled:active {
+    background-color: transparent;
 }
 
 .page-label strong {
